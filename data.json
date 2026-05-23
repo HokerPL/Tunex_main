@@ -1,0 +1,272 @@
+{
+  "data": {
+    "brands": [
+      {"id": 1, "name": "Brand 1", "logo": "../images/akro.svg" },
+      {"id": 2, "name": "Brand 2", "logo": "../images/kw.svg" },
+      {"id": 3, "name": "Brand 3", "logo": "../images/eventuri.svg" },
+      {"id": 4, "name": "Brand 4", "logo": "../images/recaro.svg" },
+      {"id": 5, "name": "Brand 5", "logo": "../images/bbs.svg" },
+      {"id": 6, "name": "Brand 6", "logo": "../images/milltek.svg" }
+    ],
+    "stats": [
+      { "id": 1,"icon": "../images/ponama.svg", "value": "10+", "label": "Лет работы" },
+      { "id": 2,"icon": "../images/monik.svg", "value": "500+", "label": "Проектов" },
+      { "id": 3,"icon": "../images/check2.svg", "value": "100%", "label": "Довольных клиентов" },
+      { "id": 4,"icon": "../images/def.svg", "value": "Гарантия", "label": "На все работы" }
+    ],
+    "projects": [
+      {
+        "id": 1,
+        "title": "BMW M3 F80",
+        "desc": "Stage 2, выхлоп, подвеска",
+        "image": "../images/m3f80.jpg"
+      },
+      {
+        "id": 2,
+        "title": "NISSAN GT-R R35",
+        "desc": "Stage 3, выхлоп, интеркулер",
+        "image": "../images/gtr35.png"
+      },
+      {
+        "id": 3,
+        "title": "TOYOTA SUPRA A90",
+        "desc": "Stage 1, Чип-тюнинг, выхлопная система",
+        "image": "../images/supraa90.png"
+      },
+      {
+        "id": 4,
+        "title": "Audi RS6 C8",
+        "desc": "Stage 1, выхлоп, обвес",
+        "image": "../images/audirs6.png"
+      },
+      {
+        "id": 5,
+        "title": "Mercedes AMG GT",
+        "desc": "Stage 2, подвеска, тюнинг",
+        "image": "../images/amggt.png"
+      }
+    ],
+    "categories": [
+        "Все товары",
+        "Выхлопные системы",
+        "Подвеска",
+        "Тормозные системы",
+        "Интерьер",
+        "Внешний тюнинг",
+        "Двигатель",
+        "Электроника"
+      ],
+    "brands-spare-parts": [
+        "Все товары",
+        "Akrapovic",
+        "KW Suspensions",
+        "Brembo",
+        "Recaro",
+        "Eventuri",
+        "BBS"
+      ],
+      "products": [
+        {
+          "id": 1,
+          "name": "Выхлопная система Akrapovic",
+          "category": "Выхлопные системы",
+          "brand": "Akrapovic",
+          "price": "от 120 000 ₽",
+          "img": "../images/products/akrapovic.png"
+        },
+        {
+          "id": 2,
+          "name": "Выхлоп Akrapovic Slip-On",
+          "category": "Выхлопные системы",
+          "brand": "Akrapovic",
+          "price": "от 85 000 ₽",
+          "img": "../images/products/Akrapovic-Slip-On.png"
+        },
+        {
+          "id": 3,
+          "name": "Выхлоп Akrapovic Evolution",
+          "category": "Выхлопные системы",
+          "brand": "Akrapovic",
+          "price": "от 160 000 ₽",
+          "img": "../images/products/akrapovic-evo.jpg"
+        },
+        {
+          "id": 4,
+          "name": "Комплект подвески KW V3",
+          "category": "Подвеска",
+          "brand": "KW Suspensions",
+          "price": "от 150 000 ₽",
+          "img": "../images/products/kwv3.jpg"
+        },
+        {
+          "id": 5,
+          "name": "Подвеска KW Clubsport",
+          "category": "Подвеска",
+          "brand": "KW Suspensions",
+          "price": "от 200 000 ₽",
+          "img": "../images/products/kwClubsport.jpg"
+        },
+        {
+          "id": 6,
+          "name": "Пружины KW Sport",
+          "category": "Подвеска",
+          "brand": "KW Suspensions",
+          "price": "от 45 000 ₽",
+          "img": "../images/products/kwsport.jpg"
+        },
+        {
+          "id": 7,
+          "name": "Тормозная система Brembo GT",
+          "category": "Тормозные системы",
+          "brand": "Brembo",
+          "price": "от 200 000 ₽",
+          "img": "../images/products/brembogt.jpg"
+        },
+        {
+          "id": 8,
+          "name": "Тормозные диски Brembo Max",
+          "category": "Тормозные системы",
+          "brand": "Brembo",
+          "price": "от 35 000 ₽",
+          "img": "../images/products/brembomax.jpg"
+        },
+        {
+          "id": 9,
+          "name": "Колодки Brembo Racing",
+          "category": "Тормозные системы",
+          "brand": "Brembo",
+          "price": "от 18 000 ₽",
+          "img": "../images/products/bremboracing.jpg"
+        },
+        {
+          "id": 10,
+          "name": "Суппорты Brembo M Caliper",
+          "category": "Тормозные системы",
+          "brand": "Brembo",
+          "price": "от 280 000 ₽",
+          "img": "../images/products/brembocaliper.jpg"
+        },
+        {
+          "id": 11,
+          "name": "Ковши Recaro Pole Position",
+          "category": "Интерьер",
+          "brand": "Recaro",
+          "price": "от 70 000 ₽",
+          "img": "../images/products/recaropole.webp  "
+        },
+        {
+          "id": 12,
+          "name": "Сиденья Recaro Sport C",
+          "category": "Интерьер",
+          "brand": "Recaro",
+          "price": "от 55 000 ₽",
+          "img": "../images/products/recarosportc.webp"
+        },
+        {
+          "id": 13,
+          "name": "Каркас безопасности Recaro",
+          "category": "Интерьер",
+          "brand": "Recaro",
+          "price": "от 90 000 ₽",
+          "img": "../images/products/recaro.jpg"
+        },
+        {
+          "id": 14,
+          "name": "Карбоновый капот",
+          "category": "Внешний тюнинг",
+          "brand": "Akrapovic",
+          "price": "от 80 000 ₽",
+          "img": "../images/products/kapot-carbon.jpg"
+        },
+        {
+          "id": 15,
+          "name": "Диффузор карбоновый",
+          "category": "Внешний тюнинг",
+          "brand": "Akrapovic",
+          "price": "от 45 000 ₽",
+          "img": "../images/products/diff-carbon.jpg"
+        },
+        {
+          "id": 16,
+          "name": "Спойлер карбон",
+          "category": "Внешний тюнинг",
+          "brand": "Akrapovic",
+          "price": "от 38 000 ₽",
+          "img": "../images/products/spoiler-carbon.avif"
+        },
+        {
+          "id": 17,
+          "name": "Кованые диски BBS Fi-R",
+          "category": "Внешний тюнинг",
+          "brand": "BBS",
+          "price": "от 90 000 ₽",
+          "img": "../images/products/diskibbsfir.jpg"
+        },
+        {
+          "id": 18,
+          "name": "Диски BBS CH-R",
+          "category": "Внешний тюнинг",
+          "brand": "BBS",
+          "price": "от 65 000 ₽",
+          "img": "../images/products/bbschr.jpg"
+        },
+        {
+          "id": 19,
+          "name": "Интеркулер Mishimoto",
+          "category": "Двигатель",
+          "brand": "Eventuri",
+          "price": "от 45 000 ₽",
+          "img": "../images/products/mishimoto.webp"
+        },
+        {
+          "id": 20,
+          "name": "Впускная система Eventuri",
+          "category": "Двигатель",
+          "brand": "Eventuri",
+          "price": "от 65 000 ₽",
+          "img": "../images/products/eventuri.jpg"
+        },
+        {
+          "id": 21,
+          "name": "Карбоновый впуск Eventuri Pro",
+          "category": "Двигатель",
+          "brand": "Eventuri",
+          "price": "от 95 000 ₽",
+          "img": "../images/products/eventuripro.webp"
+        },
+        {
+          "id": 22,
+          "name": "Масляный радиатор",
+          "category": "Двигатель",
+          "brand": "Eventuri",
+          "price": "от 28 000 ₽",
+          "img": "../images/products/maslo.jpg"
+        },
+        {
+          "id": 23,
+          "name": "Чип-тюнинг Stage 1",
+          "category": "Электроника",
+          "brand": "Akrapovic",
+          "price": "от 18 000 ₽",
+          "img": "../images/dvigatel.webp"
+        },
+        {
+          "id": 24,
+          "name": "Чип-тюнинг Stage 2",
+          "category": "Электроника",
+          "brand": "Akrapovic",
+          "price": "от 35 000 ₽",
+          "img": "../images/dvigatel.webp"
+        },
+        {
+          "id": 25,
+          "name": "Чип-тюнинг Stage 3",
+          "category": "Электроника",
+          "brand": "Akrapovic",
+          "price": "от 65 000 ₽",
+          "img": "../images/dvigatel.webp"
+        }
+      ]
+    }
+  }
+
